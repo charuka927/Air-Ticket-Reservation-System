@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    min-height: 100vh;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #041942;
+    color: white;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    text-align: center;
+    border-bottom: 1px solid #1a3a6d;
+    padding-bottom: 15px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cfd8dc;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.sidebar a:hover {
+    background: #1a3a6d;
+    color: white;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+}
+
+.header {
+    background: white;
+    padding: 10px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* STAT CARDS (DEFAULT VIEW) */
+.stats-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+.stat-card {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* FORM & TABLE BOXES */
+.form-box { width: 30%; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.table-box { width: 65%; background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+
+.form-box input, .form-box button { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+.form-box button { background: #c7860e; color: white; border: none; cursor: pointer; font-weight: bold; }
+.form-box button:hover { background: #a66f0b; }
+
+table { width: 100%; border-collapse: collapse; }
+table th { background: #f8f9fa; text-align: left; padding: 12px; border-bottom: 2px solid #dee2e6; }
+table td { padding: 12px; border-bottom: 1px solid #eee; }
+
+.delete-btn { color: #d32f2f; text-decoration: none; font-weight: bold; }
+

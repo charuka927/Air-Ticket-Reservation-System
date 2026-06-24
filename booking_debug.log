@@ -1,0 +1,32 @@
+2026-06-23T08:25:17+02:00 | Preparing booking insert - ref=CS-2026-EF0C, user=5, flight=6, price=120000, status=confirmed
+2026-06-23T08:25:17+02:00 | Execute succeeded, booking_id=9
+2026-06-23T08:33:50+02:00 | Preparing booking insert - ref=CS-2026-DDAA, user=5, flight=6, price=120000, status=confirmed
+2026-06-23T08:33:50+02:00 | Execute succeeded, booking_id=10
+2026-06-23T08:33:50+02:00 | DB stored - user_id=5, flight_id=6
+2026-06-23T08:40:26+02:00 | Preparing booking insert - ref=CS-2026-5438, user=6, flight=6, price=120000, status=confirmed
+2026-06-23T08:40:26+02:00 | Execute succeeded, booking_id=11
+2026-06-23T08:40:26+02:00 | DB stored - user_id=6, flight_id=6
+2026-06-23T08:47:30+02:00 | Preparing booking insert - ref=CS-2026-3844, user=6, flight=10, price=52000, status=confirmed
+2026-06-23T08:47:30+02:00 | Execute succeeded, booking_id=12
+2026-06-23T08:47:30+02:00 | DB stored - user_id=6, flight_id=10
+2026-06-23T08:48:07+02:00 | Preparing booking insert - ref=CS-2026-E8F0, user=5, flight=10, price=52000, status=confirmed
+2026-06-23T08:48:07+02:00 | Execute succeeded, booking_id=13
+2026-06-23T08:48:07+02:00 | DB stored - user_id=5, flight_id=10
+2026-06-23T09:55:35+02:00 | Preparing booking insert - ref=CS-2026-2877, user=2, flight=12, price=95000, status=confirmed
+2026-06-23T09:55:35+02:00 | Execute succeeded, booking_id=14
+2026-06-23T09:55:35+02:00 | DB stored - user_id=2, flight_id=12
+2026-06-23T09:58:03+02:00 | Preparing booking insert - ref=CS-2026-A01A, user=2, flight=6, price=120000, status=confirmed
+2026-06-23T09:58:03+02:00 | Execute succeeded, booking_id=15
+2026-06-23T09:58:03+02:00 | DB stored - user_id=2, flight_id=6
+2026-06-23T10:01:06+02:00 | Preparing booking insert - ref=CS-2026-B7D4, user=2, flight=6, price=120000, status=confirmed
+2026-06-23T10:01:06+02:00 | Execute succeeded, booking_id=16
+2026-06-23T10:01:06+02:00 | DB stored - user_id=2, flight_id=6
+2026-06-23T12:16:56+02:00 | Preparing booking insert - ref=CS-2026-B70E, user=2, flight=6, price=120000, status=confirmed
+2026-06-23T12:16:56+02:00 | Execute succeeded, booking_id=17
+2026-06-23T12:16:56+02:00 | DB stored - user_id=2, flight_id=6
+2026-06-23T12:59:51+02:00 | Preparing booking insert - ref=CS-2026-2A5A, user=7, flight=12, price=95000, status=confirmed
+2026-06-23T12:59:51+02:00 | Execute succeeded, booking_id=18
+2026-06-23T12:59:51+02:00 | DB stored - user_id=7, flight_id=12
+2026-06-23T13:01:36+02:00 | Preparing booking insert - ref=CS-2026-037F, user=2, flight=9, price=32000, status=confirmed
+2026-06-23T13:01:36+02:00 | Execute succeeded, booking_id=19
+2026-06-23T13:01:37+02:00 | DB stored - user_id=2, flight_id=9
